@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Daftar Mahasiswa{% endblock %}
+{% block content %}
+<h2>Daftar Mahasiswa</h2>
+<table>
+  <tr><th>NIM</th><th>Nama</th><th>Tahun Masuk</th><th>Tanggal Lahir</th><th>Alamat</th></tr>
+  {% for mhs in data %}
+  <tr>
+    <td>{{ mhs.nim }}</td>
+    <td>{{ mhs.nama }}</td>
+    <td>{{ mhs.tahun_masuk }}</td>
+    <td>{{ mhs.tanggal_lahir.strftime('%d %b %Y') }}</td>
+    <td>{{ mhs.alamat }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

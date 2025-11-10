@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Tambah Mahasiswa{% endblock %}
+{% block content %}
+<h2>Tambah Mahasiswa</h2>
+<form method="POST">
+  <label>NIM</label>
+  <input type="text" name="nim" required>
+
+  <label>Nama</label>
+  <input type="text" name="nama" required>
+
+  <label>Tahun Masuk</label>
+  <input type="text" name="tahun_masuk" maxlength="4" required>
+
+  <label>Tanggal Lahir</label>
+  <input type="date" name="tanggal_lahir" required>
+
+  <label>Alamat</label>
+  <textarea name="alamat"></textarea>
+
+  <button type="submit">Simpan</button>
+</form>
+{% endblock %}
